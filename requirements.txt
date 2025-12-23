@@ -1,0 +1,21 @@
+# ===== Core =====
+python-dotenv>=1.0.0
+
+# ===== Vector DB =====
+chromadb==0.4.24
+
+# ===== LangChain (버전 통일) =====
+langchain==0.1.12
+langchain-community==0.0.38
+langchain-text-splitters==0.0.1
+
+# ===== Embeddings =====
+sentence-transformers==2.2.2
+huggingface-hub==0.20.3
+
+# ===== LLM =====
+openai>=1.12.0
+
+# ===== Utils =====
+tqdm
+pydantic<2.0

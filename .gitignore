@@ -1,0 +1,25 @@
+# ===== Models & Data =====
+models/
+*.gguf
+data/diaries/
+
+# ===== Vector DB =====
+chroma_db/
+
+# ===== Python Cache =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ===== Virtual Envs =====
+rag_env/
+venv/
+rag_env/Lib/site-packages/torch/lib/torch_cpu.dll
+
+# ===== Env =====
+.env
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
